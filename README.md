@@ -16,5 +16,5 @@
    pytest --cov=./ --cov-report=term-missing
    ```
 
-## 🛠️ Pipeline
+## Pipeline
 Este repositório já está configurado com **GitHub Actions** para executar os testes automaticamente em cada push.
